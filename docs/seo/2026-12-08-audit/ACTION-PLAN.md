@@ -141,3 +141,16 @@ no clicks, position improving 22 to 15.
 ## Not checked
 
 Bing links: no Bing key on this Mac. Performance and LCP, and prose similarity, were not re-run.
+
+## Later on 2026-12-08
+
+- F4 shipped: the hire list and the cost guide are live as 2027 editions (titles verified with curl).
+  Experiment: `seo-vault/experiments/2026-12-08-robpalmer-site-dr-hire-list-2027-edition.md`, re-measure 2027-01-05.
+- Headline analyzer: body links added from how-to-write-a-headline, how-to-write-a-sales-page and
+  copywriting-formulas. It already had links from four posts, so links were not why it is uncrawled.
+- Indexing requests still to make (Search Console returned "Quota Exceeded" on 12-08):
+  best-direct-response-copywriter-to-hire, how-much-does-a-direct-response-copywriter-cost,
+  claude-code-angle-finder-skill, /services/upsell-downsell-copywriter,
+  what-is-direct-response-copywriting, landing-page-copywriting, email-copywriting, /tools/headline-analyzer.
+- Not done: the other list posts (financial, VSL, email, sales letter, supplement, ecommerce) and
+  how-much-does-a-vsl-cost still say 2026. Their availability lines need the same confirmation first.
