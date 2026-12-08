@@ -152,5 +152,8 @@ Bing links: no Bing key on this Mac. Performance and LCP, and prose similarity, 
   best-direct-response-copywriter-to-hire, how-much-does-a-direct-response-copywriter-cost,
   claude-code-angle-finder-skill, /services/upsell-downsell-copywriter,
   what-is-direct-response-copywriting, landing-page-copywriting, email-copywriting, /tools/headline-analyzer.
-- Not done: the other list posts (financial, VSL, email, sales letter, supplement, ecommerce) and
-  how-much-does-a-vsl-cost still say 2026. Their availability lines need the same confirmation first.
+- The six other list posts (financial, VSL, email, sales letter, supplement, ecommerce) and
+  how-much-does-a-vsl-cost are live as 2027 editions; Rob confirmed every availability line and the
+  VSL rates on 12-08. Availability now reads "as of December 2026". Three dated facts about other
+  people were left at 2026 (Email Players' fifteenth year, the 80/20 Email MBA release, boot camps
+  still running). No indexing requests made for these seven (quota); 13 URLs sent to IndexNow.
