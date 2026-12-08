@@ -19,7 +19,7 @@ Search Console data ends 2026-12-05.
 
 ## Findings, by expected effect
 
-### F1. Three URLs now split "financial copywriter"; the vertical fell from 9 to 24. OPEN, Rob's decision
+### F1. Three URLs now split "financial copywriter"; the vertical fell from 9 to 24. SHIPPED 2026-12-08
 
 Evidence (Search Console, query = `financial copywriter`, page dimension):
 
@@ -37,11 +37,14 @@ Scope: checked `direct response copywriter`, `vsl copywriter`, `supplement copyw
 `creative strategist`, `best copywriters`; only the financial query shows a new split.
 Recommended fix: 308 `/blog/financial-copywriters` to `/verticals/financial-copywriter`, carrying
 its "Six Checks" hiring section across; keep the list post (a different format) and give it an
-exact-anchor body link to the vertical. Not done: it retires a post. Not checked: the live SERP
-for the query, which should be read before the redirect.
+exact-anchor body link to the vertical.
+Done 2026-12-08 with Rob's yes: live results for the query are service pages, agencies and job
+boards, so the vertical is the matching format. 308 live (`curl -sI` returns 308 to the vertical),
+six checks on the vertical, three posts relinked, indexing requested. Experiment file:
+`seo-vault/experiments/2026-12-08-robpalmer-site-financial-copywriter-consolidation.md`, re-measure 12-29.
 Check after: same query-by-page pull two and four weeks later; target the vertical back under 12.
 
-### F2. 28 sitemap pages have no crawl record at Google; the November rewrite is mostly unread. OPEN, needs a login
+### F2. 28 sitemap pages have no crawl record at Google; the November rewrite is mostly unread. PART DONE
 
 Evidence: `seo coverage robpalmer-site` 2026-12-08. 19 "Discovered", 9 "URL is unknown to Google",
 13 "Crawled - currently not indexed". Twenty-two posts that had a May to August crawl date on
@@ -58,6 +61,12 @@ Fix: request indexing in the Search Console UI, about ten a day, in this order:
 `/blog/email-copywriting`, `/tools/headline-analyzer`.
 Command: `node scripts/gsc-request-indexing.cjs <url> 9223` (browser profile
 `~/.cache/claude-google-chrome-profile` was signed out on 12-08).
+Requested 2026-12-08 (confirmed "Indexing requested"): hire-a-vsl-copywriter,
+best-sales-letter-copywriters, vsl-vs-tsl, free-vsl-copywriting-guide, claude-code-static-ad-skill,
+plus the financial vertical. Search Console then returned errors for every further request, so
+these six remain: claude-code-angle-finder-skill, /services/upsell-downsell-copywriter,
+what-is-direct-response-copywriting, landing-page-copywriting, email-copywriting,
+/tools/headline-analyzer.
 Done today: 82 URLs changed since 11-10 submitted to IndexNow (HTTP 200), which reaches Bing only.
 Check after: `seo coverage robpalmer-site` on 2026-12-21.
 
@@ -119,8 +128,16 @@ no clicks, position improving 22 to 15.
 - `/blog`, `/privacy`, `/terms`, `/tools` with no inbound content link: linked from navigation and footer.
 - `seo links` still listing the F3 link after the deploy: the tool's page cache; live HTML is clean.
 
+## Search Console UI numbers, read 2026-12-08
+
+- Generative AI features, 28 days to 12-05: 250 clicks, 25.2K impressions. That is about a
+  quarter of all Google clicks (927 in the UI for the same window). Top pages:
+  claude-code-copywriting-skills 37 clicks, famous-copywriters 28, best-claude-code-skills 20,
+  is-copywriting-dead 18, copywriting-hooks 17, claude-code-ad-copy-skill 16. First recorded reading.
+- Links report: 177 external links from 88 linking sites. vumiko.com (Rob's own) is the largest
+  at 22 pages. First recorded reading from this report.
+- Sitemap: Success, last read 2026-12-04, 196 pages.
+
 ## Not checked
 
-Search Console UI numbers (Generative AI features impressions, Links report, sitemap status):
-browser signed out. Bing links: no Bing key on this Mac. AI citation run: paid, needs a go-ahead.
-Live SERPs, performance and LCP, and prose similarity were not re-run.
+Bing links: no Bing key on this Mac. Performance and LCP, and prose similarity, were not re-run.
