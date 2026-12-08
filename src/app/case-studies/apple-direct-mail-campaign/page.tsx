@@ -9,6 +9,7 @@ import { CountUp } from '@/components/ui/CountUp'
 import { CTABanner } from '@/components/blocks/CTABanner'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { JsonLd } from '@/components/seo/JsonLd'
+import { STATIC_UPDATED, isoDateTime } from '@/lib/page-dates'
 import { SITE_URL } from '@/lib/constants'
 import { caseStudies } from '../_data/case-studies'
 
@@ -20,8 +21,8 @@ const caseStudyJsonLd = {
   headline: 'Apple UK Direct Mail Campaign: Case Study',
   description: 'How Rob Palmer created a direct mail campaign for Apple Computer UK that was so successful it overwhelmed demand and had to be shut down.',
   image: `${SITE_URL}${cs.heroImage}`,
-  datePublished: '2024-01-10',
-  dateModified: '2024-01-10',
+  datePublished: isoDateTime('2024-01-10'),
+  dateModified: isoDateTime(STATIC_UPDATED['/case-studies/apple-direct-mail-campaign']),
   author: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: 'Rob Palmer', url: SITE_URL },
   publisher: {
     '@type': 'Organization',

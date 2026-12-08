@@ -9,6 +9,7 @@ import { CountUp } from '@/components/ui/CountUp'
 import { CTABanner } from '@/components/blocks/CTABanner'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { JsonLd } from '@/components/seo/JsonLd'
+import { STATIC_UPDATED, isoDateTime } from '@/lib/page-dates'
 import { SITE_URL } from '@/lib/constants'
 import { caseStudies } from '../_data/case-studies'
 
@@ -20,8 +21,8 @@ const caseStudyJsonLd = {
   headline: 'The $523M Secret Weapon Campaign: Belron/Safelite Case Study',
   description: 'How Rob Palmer created a direct-response campaign for Belron/Safelite that generated $523 million in sales over 9 years.',
   image: `${SITE_URL}${cs.heroImage}`,
-  datePublished: '2024-01-15',
-  dateModified: '2024-01-15',
+  datePublished: isoDateTime('2024-01-15'),
+  dateModified: isoDateTime(STATIC_UPDATED['/case-studies/belron-safelite-523m-campaign']),
   author: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: 'Rob Palmer', url: SITE_URL },
   publisher: {
     '@type': 'Organization',

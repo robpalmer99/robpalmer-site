@@ -77,6 +77,32 @@ for (const f of readdirSync(blogDir).filter((f) => f.endsWith('.mdx'))) {
     errors.push(`${f}: missing heroImage ${hero[1]}`)
 }
 
+// Related-page pills on blog posts come from src/lib/content-links.ts. A slug
+// there that is not a real service or vertical renders a 404 link on every post
+// carrying the tag (seen 2026-12-08: a vertical slug filed under tagToService).
+{
+  const cl = readFileSync(join(root, 'src/lib/content-links.ts'), 'utf8')
+  const block = (name) => {
+    const i = cl.indexOf(`const ${name}`)
+    if (i < 0) { errors.push(`content-links.ts: ${name} not found`); return '' }
+    return cl.slice(i, cl.indexOf('\n}\n', i))
+  }
+  const values = (b) => [...b.matchAll(/'([a-z0-9-]+)',?\s*$/gm)].map((m) => m[1])
+  const keys = (b) => [...b.matchAll(/^\s*'?([a-z0-9-]+)'?:/gm)].map((m) => m[1])
+  for (const [name, set, kind] of [
+    ['categoryToServices', services, 'service'], ['tagToService', services, 'service'],
+    ['categoryToVerticals', verticals, 'vertical'], ['tagToVertical', verticals, 'vertical'],
+  ]) {
+    for (const slug of new Set(values(block(name))))
+      if (!set.includes(slug)) errors.push(`content-links.ts: ${name} points at unknown ${kind} "${slug}"`)
+  }
+  for (const [name, set] of [['serviceTitles', services], ['verticalTitles', verticals]]) {
+    const have = keys(block(name))
+    for (const slug of set)
+      if (!have.includes(slug)) errors.push(`content-links.ts: ${name} has no title for "${slug}" (pill would show the raw slug)`)
+  }
+}
+
 if (errors.length) {
   console.error(`✗ ${errors.length} broken internal link(s):\n` + errors.join('\n'))
   process.exit(1)

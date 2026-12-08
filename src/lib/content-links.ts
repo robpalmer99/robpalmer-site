@@ -208,8 +208,6 @@ const tagToService: Record<string, string> = {
   'hire vsl copywriter': 'vsl-copywriter',
   'vsl copywriter near me': 'vsl-copywriter',
   'vsl script writer': 'vsl-copywriter',
-  'best financial copywriters': 'financial-copywriter',
-  'financial copywriter for hire': 'financial-copywriter',
   'creative strategist vs media buyer': 'creative-strategist',
   'claude code for ecommerce brands': 'ai-marketing-consultant',
   'claude code vs chatgpt': 'ai-marketing-consultant',
@@ -256,6 +254,9 @@ const tagToVertical: Record<string, string> = {
   finance: 'financial-copywriter',
   financial: 'financial-copywriter',
   'financial copywriting': 'financial-copywriter',
+  'financial copywriters': 'financial-copywriter',
+  'best financial copywriters': 'financial-copywriter',
+  'financial copywriter for hire': 'financial-copywriter',
   ecommerce: 'ecommerce-dtc-copywriter',
   'e-commerce': 'ecommerce-dtc-copywriter',
   dtc: 'ecommerce-dtc-copywriter',
@@ -285,6 +286,8 @@ const serviceTitles: Record<string, string> = {
   'ai-marketing-consultant': 'AI Marketing Consultant',
   'conversion-rate-optimization': 'Conversion Rate Optimization',
   'direct-response-copywriter': 'Direct Response Copywriter',
+  'google-ads-management': 'Google Ads Copywriting',
+  'executive-speechwriter': 'Executive Speechwriter',
 }
 
 const verticalTitles: Record<string, string> = {
@@ -294,6 +297,7 @@ const verticalTitles: Record<string, string> = {
   'clickbank-copywriter': 'ClickBank',
   'saas-copywriter': 'SaaS',
   'info-product-copywriter': 'Info Products',
+  'corporate-copywriter': 'Corporate & B2B',
 }
 
 export function getRelatedPages(

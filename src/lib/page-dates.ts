@@ -60,3 +60,11 @@ export function serviceUpdated(slug: string): string {
 export function verticalUpdated(slug: string): string {
   return VERTICAL_UPDATED[slug] || VERTICAL_UPDATED_DEFAULT
 }
+
+/**
+ * Schema.org dates as full ISO date-times with a zone. Content dates are stored
+ * as YYYY-MM-DD; a bare date leaves the zone to the reader's guess.
+ */
+export function isoDateTime(d: string): string {
+  return /^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T00:00:00+00:00` : d
+}

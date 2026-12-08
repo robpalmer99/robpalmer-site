@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/Button'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { DetailPageLayout } from '@/components/blocks/DetailPageLayout'
 import { SITE_URL } from '@/lib/constants'
-import { verticalUpdated } from '@/lib/page-dates'
+import { verticalUpdated, isoDateTime } from '@/lib/page-dates'
 import { getVerticalBySlug, getAllVerticalSlugs, verticals as allVerticals } from '@/app/verticals/_data/verticals'
 import { services } from '@/app/services/_data/services'
 
@@ -77,7 +77,7 @@ export default async function VerticalPage({ params }: VerticalPageProps) {
     url: `${SITE_URL}/verticals/${slug}`,
     name: vertical.metaTitle,
     isPartOf: { '@id': `${SITE_URL}/#website` },
-    dateModified: verticalUpdated(slug),
+    dateModified: isoDateTime(verticalUpdated(slug)),
   }
 
   const faqSchema = vertical.faqs.length > 0

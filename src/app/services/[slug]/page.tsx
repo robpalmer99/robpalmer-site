@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/Button'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { DetailPageLayout } from '@/components/blocks/DetailPageLayout'
 import { SITE_URL } from '@/lib/constants'
-import { serviceUpdated } from '@/lib/page-dates'
+import { serviceUpdated, isoDateTime } from '@/lib/page-dates'
 import { getServiceBySlug, getAllServiceSlugs, services as allServices } from '../_data/services'
 import { verticals } from '@/app/verticals/_data/verticals'
 
@@ -93,7 +93,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
     url: `${SITE_URL}/services/${slug}`,
     name: service.metaTitle,
     isPartOf: { '@id': `${SITE_URL}/#website` },
-    dateModified: serviceUpdated(slug),
+    dateModified: isoDateTime(serviceUpdated(slug)),
   }
 
   const faqSchema = {

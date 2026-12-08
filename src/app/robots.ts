@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       // Deliberate policy (2026-06-12): maximum AI visibility. Search AND
       // training crawlers are all welcome — the business benefits from
       // models knowing who Rob Palmer is. Explicit > implicit.
-      ...['GPTBot', 'OAI-SearchBot', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'CCBot'].map((bot) => ({
+      ...['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'CCBot'].map((bot) => ({
         userAgent: bot,
         allow: '/',
       })),

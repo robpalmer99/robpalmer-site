@@ -21,6 +21,7 @@ import Link from 'next/link'
 import { BlogPostCard } from '@/components/blocks/BlogPostCard'
 import { getBlogPostContent, getAllBlogSlugs, getRelatedPosts } from '@/lib/mdx'
 import { formatDate } from '@/lib/utils'
+import { isoDateTime } from '@/lib/page-dates'
 import { SITE_URL } from '@/lib/constants'
 import { getRelatedPages } from '@/lib/content-links'
 import { getPublicImageSize } from '@/lib/image-dims'
@@ -119,10 +120,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     '@type': 'Article',
     headline: post.meta.title,
     description: post.meta.description,
-    datePublished: post.meta.date,
+    datePublished: isoDateTime(post.meta.date),
     // Only claim a modification date when the post has genuinely been updated —
     // emitting datePublished as dateModified tells Google nothing ever changes.
-    ...(post.meta.updated && { dateModified: post.meta.updated }),
+    ...(post.meta.updated && { dateModified: isoDateTime(post.meta.updated) }),
     author: {
       '@type': 'Person',
       '@id': `${SITE_URL}/#person`,

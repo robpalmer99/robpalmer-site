@@ -15,7 +15,7 @@ import { SampleExhibit } from '@/components/blocks/SampleExhibit'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { SITE_URL, TESTIMONIAL_COUNT } from '@/lib/constants'
 import { testimonials } from '@/content/testimonials'
-import { STATIC_UPDATED } from '@/lib/page-dates'
+import { STATIC_UPDATED, isoDateTime } from '@/lib/page-dates'
 import { portfolioItems, featuredSamples } from './_data/portfolio'
 
 const DRIVE_URL = 'https://drive.google.com/drive/folders/1ivFq-UhqthNnaGhlp6nJOc1G9s7H4iDI'
@@ -75,7 +75,7 @@ const webPageSchema = {
   url: `${SITE_URL}/portfolio`,
   name: 'Copywriting Portfolio: VSL, Sales Page & Email Samples',
   isPartOf: { '@id': `${SITE_URL}/#website` },
-  dateModified: STATIC_UPDATED['/portfolio'],
+  dateModified: isoDateTime(STATIC_UPDATED['/portfolio']),
 }
 
 const itemListSchema = {
