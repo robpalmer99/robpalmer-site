@@ -325,6 +325,19 @@ export const verticals: Vertical[] = [
         ],
       },
       {
+        heading: 'How to Hire a Financial Copywriter: Six Checks',
+        content:
+          'Before you sign anyone, run these checks. They take one call and an hour with the samples.',
+        bullets: [
+          '<strong>Ask for named financial results.</strong> Which promotion, which asset, what number. Then check them against a client name, a testimonial or a live page. "Fortune 500 experience" with no campaign behind it is not a result.',
+          '<strong>Ask what happened in compliance review.</strong> How many rounds, who reviewed, and what was cut. A copywriter who has never sat through a reviewer\'s markup cannot tell you.',
+          '<strong>Match their experience to your regulator.</strong> A broker-dealer answers to FINRA Rule 2210, an investment adviser to the SEC marketing rule, a publisher mostly to the FTC. Ask which of those they have written under.',
+          '<strong>Read the samples for disclosures.</strong> Look for performance claims with a source and a date, risk language inside the argument rather than stuck on the end, and no promissory phrasing.',
+          '<strong>Ask who substantiates each claim.</strong> You need a claims file that matches every number in the copy to its source. If the writer says that is legal\'s job, expect rework.',
+          '<strong>Agree the revision process in writing.</strong> Who consolidates compliance comments, how many rounds are included, and what turnaround you can expect.',
+        ],
+      },
+      {
         heading: 'Asset Types I Write for Financial Publishers and Fund Operators',
         content:
           'Financial publishers and fund operators don\'t buy copy by category \u2014 they buy regulated promotion systems. Each asset has different mechanics, but they\'re engineered to work as one. The asset types below are the ones I ship most often for financial publishers, fund operators, and trading-platform marketers.',

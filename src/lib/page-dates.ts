@@ -48,7 +48,7 @@ const VERTICAL_UPDATED: Record<string, string> = {
   'info-product-copywriter': '2026-10-19',
   'saas-copywriter': '2026-10-19',
   'clickbank-copywriter': '2026-10-19',
-  'financial-copywriter': '2026-10-19',
+  'financial-copywriter': '2026-12-08',
   'health-supplement-copywriter': '2026-10-19',
   'ecommerce-dtc-copywriter': '2026-10-19',
 }

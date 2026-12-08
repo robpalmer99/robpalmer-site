@@ -262,6 +262,12 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        // 2026-12-08: split "financial copywriter" with the vertical; hiring checks moved there.
+        source: '/blog/financial-copywriters',
+        destination: '/verticals/financial-copywriter',
+        permanent: true,
+      },
+      {
         source: '/blog/ai-sales-page-generator',
         destination: '/blog/can-ai-write-sales-copy',
         permanent: true,
